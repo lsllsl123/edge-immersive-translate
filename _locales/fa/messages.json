@@ -1,116 +1,119 @@
-{
+﻿{
    "PdfProFile": {
-      "message": "ترجمه PDF Pro محرک هوش مصنوعی"
+      "message": "AI 驱动的 PDF Pro 翻译"
    },
    "babelDOC": {
-      "message": "بابل‌داک ترجمه PDF با حفظ طرح‌بندی"
+      "message": "BabelDOC 保留排版 PDF 翻译"
    },
    "brandDescription": {
-      "message": "Web bilingual translation, completely free to use, supports Deepl/Google/Bing/Tencent/Youdao, etc."
-   },
+      "message": "【本地沉浸式翻译】私有 API 驱动的双语对照网页翻译插件，支持PDF翻译（保留排版），视频双语字幕翻译，EPUB电子书翻译；接入自有 API 提供翻译算力"
+    },
+
    "brandDescriptionForSafari": {
-      "message": "[ترجمه فرو رفته] یک افزونه ترجمه صفحه وب دوزبانه رایگان (متن اصلی / ترجمه) ، در عین حال پشتیبانی از ترجمه PDF و ترجمه کتاب الکترونیکی EPUB با حفظ طرح بندی اصلی سند ، ترجمه زیرنویس دوزبانه ویدئوی آنلاین YouTube / Netflix ، پشتیبانی از خدمات ترجمه اصلی Deepl / Google؛"
+      "message": "【沉浸式翻译】一款免费的（原文/译文）双语对照网页翻译插件，同时支持PDF翻译和EPUB电子书翻译且保留原文档排版，YouTube/Netflix等在线视频双语字幕翻译，支持Deepl/Google等主流翻译服务;"
    },
    "brandName": {
-      "message": "ترجمه همه‌جانبه - ترجمه وب و پی‌دی‌اف"
-   },
+      "message": "本地沉浸式翻译 - 私有 API 双语网页翻译"
+    },
+
    "openAboutPage": {
-      "message": "درباره / بازخورد / حمایت مالی"
+      "message": "关于/反馈"
    },
    "openAiWritingModal": {
-      "message": "باز کردن پنجره AI Write"
+      "message": "打开 AI Write 弹窗"
    },
    "openEbookBuilder": {
-      "message": "کتاب های الکترونیکی دو زبانه EPUB ایجاد کنید"
+      "message": "制作双语 EPUB 电子书"
    },
    "openEbookViewer": {
-      "message": "کتاب های الکترونیکی محلی را بخوانید"
+      "message": "阅读本地电子书"
    },
    "openOptionsPage": {
-      "message": "برگه تنظیمات را باز کنید"
+      "message": "打开设置页"
    },
    "shortBrandName": {
-      "message": "ترجمه همه جانبه"
-   },
+      "message": "本地沉浸式翻译"
+    },
+
    "textTranslate": {
-      "message": "ترجمه متن"
+      "message": "文本翻译"
    },
    "toggleMouseHoverTranslateDirectly": {
-      "message": "در صفحه، به طور موقت فعال یا غیرفعال کردن ترجمه مستقیم موس هنگام اشاره"
+      "message": "在页面上临时启用或关闭鼠标悬停直接翻译"
    },
    "toggleOnlyTransation": {
-      "message": "به /حالت فقط ترجمه بروید"
+      "message": "切换双语/仅译文模式"
    },
    "toggleSidePanel": {
-      "message": "باز/بسته کردن پانل کناری"
+      "message": "开启/关闭侧边栏"
    },
    "toggleTranslatePage": {
-      "message": "ترجمه به {targetLanguage}"
+      "message": "翻译为{targetLanguage}"
    },
    "toggleTranslatePageOfficialPage": {
-      "message": "ترجمه صفحه وب/نمایش متن اصلی"
+      "message": "翻译网页/显示原文"
    },
    "toggleTranslateTheMainPage": {
-      "message": "ترجمه قسمت‌های اصلی برگه/نمایش متن اصلی"
+      "message": "翻译页面主要区域/显示原文"
    },
    "toggleTranslateTheWholePage": {
-      "message": "ترجمه تمام برگه/نمایش متن اصلی"
+      "message": "翻译页面全部区域/显示原文"
    },
    "toggleTranslateToThePageEndImmediately": {
-      "message": "از انتهای برگه ترجمه کنید/نمایش متن اصلی"
+      "message": "立即翻译到页面底部/显示原文"
    },
    "toggleTranslationMask": {
-      "message": "نمایش/پنهان کردن جلوه تاری ترجمه"
+      "message": "切换当前页面译文为模糊效果（学习模式）"
    },
    "toggleVideoSubtitlePreTranslation": {
-      "message": "تغییر زیرنویس دوزبانه با استفاده از تنظیمات ترجمه فرو رفته اولویت دارد"
+      "message": "切换双语字幕优先使用沉浸式翻译设置"
    },
    "translateInputBox": {
-      "message": "ترجمه محتوای جعبه ورودی فعلی"
+      "message": "翻译当前输入框内容"
    },
    "translateLocalHtmlFile": {
-      "message": "翻译本地 HTML 文件"
+      "message": "翻译 HTML/txt 文件"
    },
    "translateLocalPdfFile": {
-      "message": "ترجمه پرونده PDF محلی"
+      "message": "翻译本地 PDF 文件"
    },
    "translateLocalSubtitleFile": {
-      "message": "ترجمه فایل های زیرنویس محلی"
+      "message": "翻译本地字幕文件"
    },
    "translateMangaMenuId": {
-      "message": "ترجمه تصویر/بازیابی تصویر"
+      "message": "翻译图片/还原图片"
    },
    "translateText": {
-      "message": "Translate \"{text}\""
+      "message": "翻译文本：\"{text}\""
    },
    "translateWithBing": {
-      "message": "از ترجمه مایکروسافت برای ترجمه موقتی صفحه فعلی استفاده کنید"
+      "message": "临时使用微软翻译当前页面"
    },
    "translateWithClaude": {
-      "message": "به طور موقت از Claude برای ترجمه صفحه فعلی استفاده کنید."
+      "message": "临时使用 Claude 翻译当前页面"
    },
    "translateWithCustom1": {
-      "message": "به طور موقت از یک سرویس ترجمه سفارشی برای ترجمه صفحه فعلی استفاده کنید (1)"
+      "message": "临时使用自定义翻译服务翻译当前页面(1)"
    },
    "translateWithCustom2": {
-      "message": "به طور موقت از یک سرویس ترجمه سفارشی برای ترجمه صفحه فعلی استفاده کنید (2)"
+      "message": "临时使用自定义翻译服务翻译当前页面(2)"
    },
    "translateWithCustom3": {
-      "message": "به طور موقت از یک سرویس ترجمه سفارشی برای ترجمه صفحه فعلی استفاده کنید (3)"
+      "message": "临时使用自定义翻译服务翻译当前页面(3)"
    },
    "translateWithDeepL": {
-      "message": "استفاده موقت از DeepL برای ترجمه صفحه فعلی"
+      "message": "临时使用 DeepL 翻译当前页面"
    },
    "translateWithGemini": {
-      "message": "به طور موقت از Gemini برای ترجمه صفحه فعلی استفاده کنید"
+      "message": "临时使用 Gemini 翻译当前页面"
    },
    "translateWithGoogle": {
-      "message": "از ترجمه گوگل برای صفحه فعلی به طور موقت استفاده کنید"
+      "message": "临时使用 Google 翻译当前页面"
    },
    "translateWithOpenAI": {
-      "message": "از OpenAI برای ترجمه موقتی صفحه فعلی استفاده کنید"
+      "message": "临时使用 OpenAI 翻译当前页面"
    },
    "translateWithTransmart": {
-      "message": "از ترجمه موقتی تنسنت برای صفحه فعلی استفاده کنید"
+      "message": "临时使用腾讯翻译当前页面"
    }
 }

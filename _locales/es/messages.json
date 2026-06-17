@@ -1,116 +1,119 @@
-{
+﻿{
    "PdfProFile": {
-      "message": "AI impulsado por PDF Pro traducción"
+      "message": "AI 驱动的 PDF Pro 翻译"
    },
    "babelDOC": {
-      "message": "BabelDOC Traducción de PDF conservando el diseño"
+      "message": "BabelDOC 保留排版 PDF 翻译"
    },
    "brandDescription": {
-      "message": "Bilingual web page translation, also supports PDF translation, bilingual Epub eBook translation, free to use."
-   },
+      "message": "【本地沉浸式翻译】私有 API 驱动的双语对照网页翻译插件，支持PDF翻译（保留排版），视频双语字幕翻译，EPUB电子书翻译；接入自有 API 提供翻译算力"
+    },
+
    "brandDescriptionForSafari": {
-      "message": "【Traducción inmersiva】Un complemento de traducción de páginas web bilingüe (original/traducción) gratuito que también soporta la traducción de PDF y libros electrónicos EPUB manteniendo el formato original del documento, la traducción de subtítulos bilingües de videos en línea como YouTube/Netflix, y soporta servicios de traducción principales como Deepl/Google;"
+      "message": "【沉浸式翻译】一款免费的（原文/译文）双语对照网页翻译插件，同时支持PDF翻译和EPUB电子书翻译且保留原文档排版，YouTube/Netflix等在线视频双语字幕翻译，支持Deepl/Google等主流翻译服务;"
    },
    "brandName": {
-      "message": "Immersion Translation: Traducción bilingüe de páginas web y documentos PDF"
-   },
+      "message": "本地沉浸式翻译 - 私有 API 双语网页翻译"
+    },
+
    "openAboutPage": {
-      "message": "Acerca de/Feedback"
+      "message": "关于/反馈"
    },
    "openAiWritingModal": {
-      "message": "Abrir ventana modal de AI Write"
+      "message": "打开 AI Write 弹窗"
    },
    "openEbookBuilder": {
-      "message": "Creación de eBooks EPUB bilingües"
+      "message": "制作双语 EPUB 电子书"
    },
    "openEbookViewer": {
-      "message": "Leer libros electrónicos locales"
+      "message": "阅读本地电子书"
    },
    "openOptionsPage": {
-      "message": "Abrir la página de configuración"
+      "message": "打开设置页"
    },
    "shortBrandName": {
-      "message": "Immersive Translate"
-   },
+      "message": "本地沉浸式翻译"
+    },
+
    "textTranslate": {
-      "message": "Traducción de texto"
+      "message": "文本翻译"
    },
    "toggleMouseHoverTranslateDirectly": {
-      "message": "Habilitar o deshabilitar temporalmente la traducción directa al pasar el mouse en la página"
+      "message": "在页面上临时启用或关闭鼠标悬停直接翻译"
    },
    "toggleOnlyTransation": {
-      "message": "Cambiar al modo bilingüe/solo texto traducido"
+      "message": "切换双语/仅译文模式"
    },
    "toggleSidePanel": {
-      "message": "Abrir/Cerrar panel lateral"
+      "message": "开启/关闭侧边栏"
    },
    "toggleTranslatePage": {
-      "message": "Traducir a {targetLanguage}"
+      "message": "翻译为{targetLanguage}"
    },
    "toggleTranslatePageOfficialPage": {
-      "message": "Traducir página web/Mostrar texto original"
+      "message": "翻译网页/显示原文"
    },
    "toggleTranslateTheMainPage": {
-      "message": "Traducir el área principal de la página/visualizar el texto original"
+      "message": "翻译页面主要区域/显示原文"
    },
    "toggleTranslateTheWholePage": {
-      "message": "Traducir todas las áreas de la página/visualizar el texto original"
+      "message": "翻译页面全部区域/显示原文"
    },
    "toggleTranslateToThePageEndImmediately": {
-      "message": "Traducción inmediata al final de la página/visualización del texto original"
+      "message": "立即翻译到页面底部/显示原文"
    },
    "toggleTranslationMask": {
-      "message": "Mostrar/ocultar el efecto de desenfoque de traslación"
+      "message": "切换当前页面译文为模糊效果（学习模式）"
    },
    "toggleVideoSubtitlePreTranslation": {
-      "message": "Cambie a subtítulos bilingües y priorice la configuración de traducción inmersiva."
+      "message": "切换双语字幕优先使用沉浸式翻译设置"
    },
    "translateInputBox": {
-      "message": "Traducir el contenido actual del cuadro de entrada."
+      "message": "翻译当前输入框内容"
    },
    "translateLocalHtmlFile": {
-      "message": "Traducir archivos HTML/txt"
+      "message": "翻译 HTML/txt 文件"
    },
    "translateLocalPdfFile": {
-      "message": "Traducir archivos PDF locales"
+      "message": "翻译本地 PDF 文件"
    },
    "translateLocalSubtitleFile": {
-      "message": "Traducir archivos de subtítulos locales"
+      "message": "翻译本地字幕文件"
    },
    "translateMangaMenuId": {
-      "message": "Traducir imagen/restaurar imagen"
+      "message": "翻译图片/还原图片"
    },
    "translateText": {
-      "message": "Translate \"{text}\""
+      "message": "翻译文本：\"{text}\""
    },
    "translateWithBing": {
-      "message": "Uso temporal de Microsoft para traducir la página actual"
+      "message": "临时使用微软翻译当前页面"
    },
    "translateWithClaude": {
-      "message": "Utilice temporalmente a Claude para traducir la página actual."
+      "message": "临时使用 Claude 翻译当前页面"
    },
    "translateWithCustom1": {
-      "message": "Uso temporal de servicios de traducción personalizados para traducir la página actual(1)"
+      "message": "临时使用自定义翻译服务翻译当前页面(1)"
    },
    "translateWithCustom2": {
-      "message": "Uso temporal de servicios de traducción personalizados para traducir la página actual(2)"
+      "message": "临时使用自定义翻译服务翻译当前页面(2)"
    },
    "translateWithCustom3": {
-      "message": "Uso temporal de servicios de traducción personalizados para traducir la página actual(3)"
+      "message": "临时使用自定义翻译服务翻译当前页面(3)"
    },
    "translateWithDeepL": {
-      "message": "Uso temporal de DeepL para traducir la página actual"
+      "message": "临时使用 DeepL 翻译当前页面"
    },
    "translateWithGemini": {
-      "message": "Usa temporalmente Gemini para traducir la página actual"
+      "message": "临时使用 Gemini 翻译当前页面"
    },
    "translateWithGoogle": {
-      "message": "Uso temporal de Google Traductor para traducir la página actual"
+      "message": "临时使用 Google 翻译当前页面"
    },
    "translateWithOpenAI": {
-      "message": "Uso temporal de OpenAI para traducir la página actual"
+      "message": "临时使用 OpenAI 翻译当前页面"
    },
    "translateWithTransmart": {
-      "message": "Uso temporal de Tencent para traducir la página actual"
+      "message": "临时使用腾讯翻译当前页面"
    }
 }

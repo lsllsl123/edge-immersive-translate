@@ -1,116 +1,119 @@
-{
+﻿{
    "PdfProFile": {
-      "message": "Yapay Zeka Odaklı PDF Pro Çevirisi"
+      "message": "AI 驱动的 PDF Pro 翻译"
    },
    "babelDOC": {
-      "message": "BabelDOC PDF düzenini koru"
+      "message": "BabelDOC 保留排版 PDF 翻译"
    },
    "brandDescription": {
-      "message": "Web sayfalarını, PDF'leri ve e-kitapları çevir, video altyazılarını çevir, dil öğren"
-   },
+      "message": "【本地沉浸式翻译】私有 API 驱动的双语对照网页翻译插件，支持PDF翻译（保留排版），视频双语字幕翻译，EPUB电子书翻译；接入自有 API 提供翻译算力"
+    },
+
    "brandDescriptionForSafari": {
-      "message": "Web sayfalarını, PDF'leri ve e-kitapları çevir, video altyazılarını çevir, dil öğren"
+      "message": "【沉浸式翻译】一款免费的（原文/译文）双语对照网页翻译插件，同时支持PDF翻译和EPUB电子书翻译且保留原文档排版，YouTube/Netflix等在线视频双语字幕翻译，支持Deepl/Google等主流翻译服务;"
    },
    "brandName": {
-      "message": "Immersive Translate - Web ve PDF Çevir"
-   },
+      "message": "本地沉浸式翻译 - 私有 API 双语网页翻译"
+    },
+
    "openAboutPage": {
-      "message": "Hakkında Sayfasını Aç"
+      "message": "关于/反馈"
    },
    "openAiWritingModal": {
-      "message": "AI Write modalını aç"
+      "message": "打开 AI Write 弹窗"
    },
    "openEbookBuilder": {
-      "message": "Çift Dilli ePUB e-Kitaplar Oluştur"
+      "message": "制作双语 EPUB 电子书"
    },
    "openEbookViewer": {
-      "message": "Yerel e-Kitapları Oku"
+      "message": "阅读本地电子书"
    },
    "openOptionsPage": {
-      "message": "Ayarlar Sayfasını Aç"
+      "message": "打开设置页"
    },
    "shortBrandName": {
-      "message": "Immersive Translate"
-   },
+      "message": "本地沉浸式翻译"
+    },
+
    "textTranslate": {
-      "message": "Metin Çevir"
+      "message": "文本翻译"
    },
    "toggleMouseHoverTranslateDirectly": {
-      "message": "Fareyi üzerine getirerek çevir"
+      "message": "在页面上临时启用或关闭鼠标悬停直接翻译"
    },
    "toggleOnlyTransation": {
-      "message": "Çift Dilli/Sadece Çeviri Moduna Geç"
+      "message": "切换双语/仅译文模式"
    },
    "toggleSidePanel": {
-      "message": "Yan Paneli Aç/Kapat"
+      "message": "开启/关闭侧边栏"
    },
    "toggleTranslatePage": {
-      "message": "{targetLanguage} olarak çevirin"
+      "message": "翻译为{targetLanguage}"
    },
    "toggleTranslatePageOfficialPage": {
-      "message": "Web sayfasını çevir/Gösterilen orijinal metin"
+      "message": "翻译网页/显示原文"
    },
    "toggleTranslateTheMainPage": {
-      "message": "Ana sayfayı çevir/Orijinal metni göster"
+      "message": "翻译页面主要区域/显示原文"
    },
    "toggleTranslateTheWholePage": {
-      "message": "Tüm sayfayı çevir/Orijinal metni göster"
+      "message": "翻译页面全部区域/显示原文"
    },
    "toggleTranslateToThePageEndImmediately": {
-      "message": "Anında sayfanın altına çevirin/Orijinal metni görüntüleyin"
+      "message": "立即翻译到页面底部/显示原文"
    },
    "toggleTranslationMask": {
-      "message": "Geçerli sayfa için çevrilmiş metinde bulanıklaştırma efektini (öğrenme modu) değiştir"
+      "message": "切换当前页面译文为模糊效果（学习模式）"
    },
    "toggleVideoSubtitlePreTranslation": {
-      "message": "Immersive Translation ile Altyazıları Önceden Çevir"
+      "message": "切换双语字幕优先使用沉浸式翻译设置"
    },
    "translateInputBox": {
-      "message": "Geçerli giriş kutusunun içeriğini çevir"
+      "message": "翻译当前输入框内容"
    },
    "translateLocalHtmlFile": {
-      "message": "Yerel HTML Dosyasını Çevir"
+      "message": "翻译 HTML/txt 文件"
    },
    "translateLocalPdfFile": {
-      "message": "Yerel PDF Dosyasını Çevir"
+      "message": "翻译本地 PDF 文件"
    },
    "translateLocalSubtitleFile": {
-      "message": "Yerel Altyazı Dosyasını Çevir"
+      "message": "翻译本地字幕文件"
    },
    "translateMangaMenuId": {
-      "message": "Görüntüyü çevir/görüntüyü geri yükle"
+      "message": "翻译图片/还原图片"
    },
    "translateText": {
-      "message": "Translate \"{text}\""
+      "message": "翻译文本：\"{text}\""
    },
    "translateWithBing": {
-      "message": "Geçici olarak sayfayı Bing ile çevir"
+      "message": "临时使用微软翻译当前页面"
    },
    "translateWithClaude": {
-      "message": "Geçici olarak sayfayı Claude ile çevir"
+      "message": "临时使用 Claude 翻译当前页面"
    },
    "translateWithCustom1": {
-      "message": "Geçerli sayfayı çevirmek için özel çeviri hizmetlerinin geçici kullanımı(1)"
+      "message": "临时使用自定义翻译服务翻译当前页面(1)"
    },
    "translateWithCustom2": {
-      "message": "Geçerli sayfayı çevirmek için özel çeviri hizmetlerinin geçici kullanımı(2)"
+      "message": "临时使用自定义翻译服务翻译当前页面(2)"
    },
    "translateWithCustom3": {
-      "message": "Geçerli sayfayı çevirmek için özel çeviri hizmetlerinin geçici kullanımı(3)"
+      "message": "临时使用自定义翻译服务翻译当前页面(3)"
    },
    "translateWithDeepL": {
-      "message": "Geçici olarak sayfayı DeepL ile çevir"
+      "message": "临时使用 DeepL 翻译当前页面"
    },
    "translateWithGemini": {
-      "message": "Geçici olarak sayfayı Gemini ile çevir"
+      "message": "临时使用 Gemini 翻译当前页面"
    },
    "translateWithGoogle": {
-      "message": "Geçici olarak sayfayı Google ile çevir"
+      "message": "临时使用 Google 翻译当前页面"
    },
    "translateWithOpenAI": {
-      "message": "Geçici olarak sayfayı OpenAI ile çevir"
+      "message": "临时使用 OpenAI 翻译当前页面"
    },
    "translateWithTransmart": {
-      "message": "Geçici olarak sayfayı Transmart ile çevir"
+      "message": "临时使用腾讯翻译当前页面"
    }
 }

@@ -106,7 +106,7 @@
          "path": "request_modifier_rule.json"
       } ]
    },
-   "default_locale": "en",
+   "default_locale": "zh_CN",
    "description": "__MSG_brandDescription__",
    "host_permissions": [ "\u003Call_urls>" ],
    "icons": {
