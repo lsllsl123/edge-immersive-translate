@@ -1,4 +1,4 @@
-{
+﻿{
    "PdfProFile": {
       "message": "AI 驱动的 PDF Pro 翻译"
    },
@@ -6,14 +6,16 @@
       "message": "BabelDOC 保留排版 PDF 翻译"
    },
    "brandDescription": {
-      "message": "【沉浸式翻译】免费的（原文/译文）双语对照网页翻译插件，支持PDF翻译（保留排版），视频双语字幕翻译（Youtube, Netflix），EPUB电子书翻译；支持人工智能AI翻译大模型（OpenAI (ChatGPT)、DeepL、Gemini(Bard) 等）"
-   },
+      "message": "【本地沉浸式翻译】私有 API 驱动的双语对照网页翻译插件，支持PDF翻译（保留排版），视频双语字幕翻译，EPUB电子书翻译；接入自有 API 提供翻译算力"
+    },
+
    "brandDescriptionForSafari": {
       "message": "【沉浸式翻译】一款免费的（原文/译文）双语对照网页翻译插件，同时支持PDF翻译和EPUB电子书翻译且保留原文档排版，YouTube/Netflix等在线视频双语字幕翻译，支持Deepl/Google等主流翻译服务;"
    },
    "brandName": {
-      "message": "沉浸式翻译 - AI 双语网页翻译 | PDF翻译 | 视频翻译 | 漫画翻译"
-   },
+      "message": "本地沉浸式翻译 - 私有 API 双语网页翻译"
+    },
+
    "openAboutPage": {
       "message": "关于/反馈"
    },
@@ -30,8 +32,9 @@
       "message": "打开设置页"
    },
    "shortBrandName": {
-      "message": "沉浸式翻译"
-   },
+      "message": "本地沉浸式翻译"
+    },
+
    "textTranslate": {
       "message": "文本翻译"
    },

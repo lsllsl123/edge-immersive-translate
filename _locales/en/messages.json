@@ -6,15 +6,15 @@
       "message": "BabelDOC Preserve PDF Layout"
    },
    "brandDescription": {
-      "message": "Free Translate Website, Translate PDF & Epub eBook, Translate Video Subtitles in Bilingual"
-   },
-   "brandDescriptionForSafari": {
+      "message": "Local Immersive Translate - Private API-powered bilingual webpage translation extension"
+      },
+      "brandDescriptionForSafari": {
       "message": "Free Translate Website, Translate PDF & Epub eBook, Translate Video Subtitles in Bilingual"
    },
    "brandName": {
-      "message": "Immersive Translate: AI Web, PDF & Video Translator"
-   },
-   "openAboutPage": {
+      "message": "Local Immersive Translate: Private API Web, PDF & Video Translator"
+      },
+      "openAboutPage": {
       "message": "About / Feedback/Sponsor"
    },
    "openAiWritingModal": {
@@ -30,9 +30,9 @@
       "message": "Open Settings Page"
    },
    "shortBrandName": {
-      "message": "Immersive Translate"
-   },
-   "textTranslate": {
+      "message": "Local Immersive Translate"
+      },
+      "textTranslate": {
       "message": "Text Translation"
    },
    "toggleMouseHoverTranslateDirectly": {
