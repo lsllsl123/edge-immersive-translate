@@ -10,7 +10,7 @@
     },
 
    "brandDescriptionForSafari": {
-      "message": "【沉浸式翻译】一款免费的（原文/译文）双语对照网页翻译插件，同时支持PDF翻译和EPUB电子书翻译且保留原文档排版，YouTube/Netflix等在线视频双语字幕翻译，支持Deepl/Google等主流翻译服务;"
+      "message": "【本地沉浸式翻译】私有 API 驱动的双语对照网页翻译插件，支持PDF翻译、视频双语字幕翻译、EPUB电子书翻译；接入自有 API 提供翻译算力"
    },
    "brandName": {
       "message": "本地沉浸式翻译 - 私有 API 双语网页翻译"
